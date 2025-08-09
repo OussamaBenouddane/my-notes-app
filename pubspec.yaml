@@ -1,0 +1,42 @@
+name: notes_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  binding: ^1.0.0
+  flutter:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.6
+  get: ^4.7.2
+  intl: ^0.20.2
+  path: ^1.9.1
+  shared_preferences: ^2.5.3
+  sqflite: ^2.4.2
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+  
+  fonts:
+  - family: Rubik
+    fonts:
+      - asset: assets\fonts\Rubik-VariableFont_wght.ttf
+      - asset: assets\fonts\Rubik-Italic-VariableFont_wght.ttf
+        style: italic
